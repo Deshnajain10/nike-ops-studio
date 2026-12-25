@@ -1,0 +1,6 @@
+{
+  "name": "Nike Ops Studio — Agentic Inventory & Admin",
+  "description": "Enterprise admin and inventory management platform for Nike D2C operations featuring Gemini AI command execution, agent JSON APIs, RBAC, Excel pipelines, and an MCP server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
